@@ -1,0 +1,55 @@
+{
+  "updates": [
+    {
+      "date": "2026-12-07",
+      "title": "Whoops something failed",
+      "description": "placeholder text",
+      "images": [
+        "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/Focus%20Chart/CustomFocusChart2.png",
+        "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/Focus%20Chart/CustomFocusChart2.png",
+        "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/Focus%20Chart/CustomFocusChart2.png"
+      ],
+      "note": "Note placeholder."
+    },
+    {
+      "date": "2026-11-18",
+      "title": "Behind The Scenes of the Datalogger project",
+      "description": "BTS images!\nDouble check your notifications are enabled to catch it as soon as it comes out :)\n This is one of my most ambitious projects yet, and I'm really trying to push the limits of my cinematography/presentation skills with this one. You won't want to miss it!",
+      "images": [
+        "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/Focus%20Chart/CustomFocusChart2.png",
+        "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/Focus%20Chart/CustomFocusChart2.png",
+        "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/Focus%20Chart/CustomFocusChart2.png",
+        "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/Focus%20Chart/CustomFocusChart2.png"
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "title": "1M Views!",
+      "description": "The pick-and-place machine video has finally passed 1 million views!\nthank you for your support!",
+      "images": [
+        "https://raw.githubusercontent.com/magmabow/updates/refs/heads/main/images/screenshot-2026-06-12-161453.webp",
+        "https://raw.githubusercontent.com/magmabow/updates/refs/heads/main/images/Screenshot_20261118_083753_YTStudio.jpg"
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "title": "X-Ray Images",
+      "description": "Here are some X-Ray images of my data logger from PCBWay!",
+      "images": [
+        "https://raw.githubusercontent.com/magmabow/updates/refs/heads/main/images/1.png",
+        "https://raw.githubusercontent.com/magmabow/updates/refs/heads/main/images/2.png"
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "title": "1M Views!",
+      "description": "The pick-and-place machine video has finally passed 1 million views!\nthank you for your support!",
+      "images": [
+        "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/Focus%20Chart/CustomFocusChart2.png",
+        "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/Focus%20Chart/CustomFocusChart2.png",
+        "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/Focus%20Chart/CustomFocusChart2.png",
+        "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/Focus%20Chart/CustomFocusChart2.png"
+      ]
+    }
+  ]
+}
