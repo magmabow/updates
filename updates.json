@@ -44,6 +44,38 @@
       "images": [
         "https://raw.githubusercontent.com/magmabow/updates/refs/heads/main/images/DataLoggerCompressed.jpg"
       ]
+    },
+    {
+      "date": "2026-10-15",
+      "title": "Camera rig and FAQ",
+      "description": "I've been getting a few emails asking about my recording setup, camera rig and other general workflow questions. Check out the FAQ section on my website for answers to most of these!\nhttps://magmabow.com/aboutme/#faq\nBy the way, this is what I use to record all of these videos: :)",
+      "images": [
+        "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/3/Camera.png"
+      ]
+    },
+    {
+      "date": "2026-8-22",
+      "title": "Mountains",
+      "description": "Brought my camera to the french alps and got this!",
+      "images": [
+        "https://raw.githubusercontent.com/magmabow/Wallpapers/refs/heads/main/Wallpaper-LowRes.jpg"
+      ]
+    },
+    {
+      "date": "2026-8-01",
+      "title": "Focus chart",
+      "description": "Made this! I feel like this will be popping up a lot in future videos, or as a general placeholder :)",
+      "images": [
+        "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/Focus%20Chart/CustomFocusChart2.png"
+      ]
+    },
+    {
+      "date": "2026-7-11",
+      "title": "Behind The Scenes",
+      "description": "Here is what a typical project looks like! This is the pick-and-place machine that i've been working on. I hope you guys enjoy it!\nVideo: https://youtu.be/YP-hdsrOYo8\nBTS: https://youtu.be/C4y-N2r-vHY",
+      "images": [
+        "https://raw.githubusercontent.com/magmabow/WebsiteImages/main/Screenshot%202026-07-11%20115129.png"
+      ]
     }
   ]
 }
