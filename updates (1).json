@@ -1,0 +1,19 @@
+{
+  "updates": [
+    {
+      "date": "2026-12-07",
+      "title": "Whoops something failed",
+      "description": [
+        "placeholder text"
+      ],
+      "image": "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/Focus%20Chart/CustomFocusChart2.png",
+      "imageAlt": "placeholder alt text to describe image ",
+      "note": "Note placeholder."
+    },
+    {
+      "date": "2026-12-01",
+      "title": "No image placeholder",
+      "description": "This is the backup updates .json file."
+    }
+  ]
+}
