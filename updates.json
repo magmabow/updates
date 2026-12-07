@@ -1,25 +1,22 @@
 {
   "updates": [
     {
-      "date": "2026-12-07",
-      "title": "Whoops something failed",
-      "description": "placeholder text",
+      "date": "2026-12-01",
+      "title": "Coming soon...",
+      "description": "New project releasing around christmas! Make sure you're subscribed with notifications on :)\nThis is a data logger with an ESP32-P4",
       "images": [
-        "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/Focus%20Chart/CustomFocusChart2.png",
-        "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/Focus%20Chart/CustomFocusChart2.png",
-        "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/Focus%20Chart/CustomFocusChart2.png"
+        "https://raw.githubusercontent.com/magmabow/updates/refs/heads/main/images/datalogger.jpg"
       ],
       "note": "Note placeholder."
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-11-21",
       "title": "Behind The Scenes of the Datalogger project",
       "description": "BTS images!\nDouble check your notifications are enabled to catch it as soon as it comes out :)\n This is one of my most ambitious projects yet, and I'm really trying to push the limits of my cinematography/presentation skills with this one. You won't want to miss it!",
       "images": [
-        "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/Focus%20Chart/CustomFocusChart2.png",
-        "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/Focus%20Chart/CustomFocusChart2.png",
-        "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/Focus%20Chart/CustomFocusChart2.png",
-        "https://raw.githubusercontent.com/magmabow/WebsiteImages/refs/heads/main/Focus%20Chart/CustomFocusChart2.png"
+        "https://raw.githubusercontent.com/magmabow/updates/refs/heads/main/images/20261127_135724.jpg",
+        "https://raw.githubusercontent.com/magmabow/updates/refs/heads/main/images/20261127_135859.jpg",
+        "https://raw.githubusercontent.com/magmabow/updates/refs/heads/main/images/20261123_183543.jpg"
       ]
     },
     {
