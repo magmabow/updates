@@ -1,6 +1,15 @@
 {
   "updates": [
     {
+      "date": "2026-12-31",
+      "title": "New award!",
+      "description": "Thanks to PCBWay for the award and gifts! This was a very nice surprise :)\n\nApologies for the delay on the next video by the way - Expect it soon! (next project also made possible by PCBWay!)",
+      "images": [
+        "https://raw.githubusercontent.com/magmabow/updates/refs/heads/main/images/_DSC5652.JPG",
+        "https://raw.githubusercontent.com/magmabow/updates/refs/heads/main/images/_DSC5661.JPG"
+      ]
+    },
+    {
       "date": "2026-12-01",
       "title": "Coming soon...",
       "description": "New project releasing around christmas! Make sure you're subscribed with notifications on :)\nThis is a data logger with an ESP32-P4",
